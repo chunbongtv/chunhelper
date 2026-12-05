@@ -4,7 +4,7 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉 방송도우미 1.3.1 설치 파일 받기](https://github.com/chunbongtv/chunhelper/releases/download/v1.3.1/ChunbongHelper_Setup_1.3.1.exe)
+### 👉 [춘봉 방송도우미 1.3.2 설치 파일 받기](https://github.com/chunbongtv/chunhelper/releases/download/v1.3.2/ChunbongHelper_Setup_1.3.2.exe)
 
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunhelper/releases)
 
@@ -50,7 +50,15 @@
 
 ### 🎡 후원 룰렛 ⭐ · 🗳 채팅 투표
 
-## 🆕 이번 버전 (1.3.1)
+## 🆕 이번 버전 (1.3.2)
+
+- 🔑 쓰던 중에 키 바꾸기: [⚙ 설정·도움] → [🔑 키 바꾸기 (무료 → PRO)] 에 새 키를 넣으면 바로 바뀌어요
+    - 다시 설치할 필요 없고, 멤버 · 테마 · 설정은 그대로예요
+    - 새 키가 틀리면 쓰던 키는 그대로 남아요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.3.1 업데이트**
 
 - ⭐ 무료 · PRO 로 나뉘었어요 (같은 프로그램, 키만 달라요 · 지금 쓰시던 키는 PRO 그대로예요)
     - 무료: 멀티캠 14명 · 테마 10종 · 아래/위 줄 · 자리비움 셔터 · 720p · 자동 핀볼 · 채팅 투표
@@ -102,8 +110,6 @@
     - 사다리 · 핀볼은 움직일 때만 그려요 (가만히 있을 땐 쉬어요)
     - PC 부담 '가볍게'면 선명하게 · 늘 움직이는 꾸밈(홀로그램 · 반짝이 …)도 쉬어요
     - 설치 파일 용량을 줄였어요 (안 쓰는 번역 파일 등 약 20MB 빼기 · 더 강하게 압축)
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.3.0 업데이트**
 
