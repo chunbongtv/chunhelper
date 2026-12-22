@@ -2,7 +2,7 @@
 
 ## ⬇️ 받기
 
-### 👉 [춘봉 방송도우미 1.4.2 설치 파일 받기](https://github.com/chunbongtv/chunhelper/releases/download/v1.4.2/ChunbongHelper_Setup_1.4.2.exe)
+### 👉 [춘봉 방송도우미 1.4.3 설치 파일 받기](https://github.com/chunbongtv/chunhelper/releases/download/v1.4.3/ChunbongHelper_Setup_1.4.3.exe)
 
 - 🗂 [지난 버전 · 업데이트 기록](https://github.com/chunbongtv/chunhelper/releases)
 
@@ -51,13 +51,19 @@
 ### ✍ 얼굴낙서 ⭐
 - 💝 별풍선을 쏜 시청자의 채팅이 내 아바타 얼굴에 '챡!' 하고 붙어요
 
-## 🆕 이번 버전 (1.4.2)
+## 🆕 이번 버전 (1.4.3)
+
+- 🔑 PRO 본인 확인에서 '키의 아이디와 달라요' 화면이 계속 나오던 문제를 고쳤어요
+    - 다른 아이디로 로그인한 뒤 [SOOP 로그인 창 열기]를 다시 누르면, 창이 뜨자마자 예전 아이디로 다시 들어가서 넘어가지 않았어요
+    - 이제 로그인 창이 예전 로그인을 지우고 로그인 화면부터 보여 줘요 → 키를 산 아이디로 로그인하면 바로 열려요
+
+<details><summary>📜 지난 업데이트 보기</summary>
+
+**1.4.2 업데이트**
 
 - 🔄 새 버전이 나왔는지 1시간마다 확인해요 (예전엔 6시간마다)
     - 새 버전이 나오면 1시간 안에 관리 화면에 [지금 업데이트] 버튼이 떠요
     - 바로 확인하고 싶으면 ⚙ 설정·도움 → 🔄 업데이트 확인 을 누르면 돼요
-
-<details><summary>📜 지난 업데이트 보기</summary>
 
 **1.4.1 업데이트**
 
